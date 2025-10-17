@@ -50,8 +50,8 @@
 
 /* ===== SIDEBAR ===== */
 .sidebar {
-    background-color: var(--ford-blue);
-    color: white;
+    background-color: rgb(41, 41, 252);
+    color: rgb(255, 255, 255);
     display: flex;
     flex-direction: column;
     height: 100vh;
@@ -136,7 +136,7 @@
     gap: 0.5rem;
     background: none;
     border: none;
-    color: white;
+    color: rgb(255, 255, 255);
     padding: 0.5rem;
     border-radius: 6px;
     cursor: pointer;
@@ -256,8 +256,8 @@
 }
 
 .botao-principal {
-    background-color: var(--ford-orange);
-    color: white;
+    background-color: orange;
+    color: rgb(255, 255, 255);
     padding: 0.75rem 1.5rem;
     text-decoration: none;
     border-radius: 6px;
@@ -265,7 +265,7 @@
 }
 
 .botao-principal:hover {
-    background-color: var(--ford-blue);
+    background-color: rgb(0, 24, 245);
 }
 
 .imagem {
